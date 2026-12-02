@@ -1,0 +1,10 @@
+# Verge Product Security Briefings
+
+Weekly briefings and material midweek updates, newest first.
+
+| Date | Edition |
+| --- | --- |
+| 2026-11-30 | [Weekly briefing](briefings/2026-11-30-weekly.md) |
+| 2026-11-26 | [Midweek update](briefings/2026-11-26-midweek.md) |
+| 2026-11-23 | [Weekly briefing](briefings/2026-11-23-weekly.md) |
+| 2026-11-19 | [Initial briefing](briefings/2026-11-19-initial.md) |
