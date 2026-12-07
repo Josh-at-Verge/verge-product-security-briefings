@@ -4,6 +4,7 @@ Weekly briefings and material midweek updates, newest first.
 
 | Date | Edition |
 | --- | --- |
+| 2026-12-07 | [Weekly briefing](briefings/2026-12-07-weekly.md) |
 | 2026-12-03 | [Midweek update](briefings/2026-12-03-midweek.md) |
 | 2026-11-30 | [Weekly briefing](briefings/2026-11-30-weekly.md) |
 | 2026-11-26 | [Midweek update](briefings/2026-11-26-midweek.md) |
